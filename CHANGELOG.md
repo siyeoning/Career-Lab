@@ -11,9 +11,26 @@ Career Lab 프로젝트의 주요 변경 사항 및 개발 이력을 기록합�
 - .gitignore 설정
 - CHANGELOG.md 생성
 
+#### Day 01 (2026.11.24)
+- Career Lab GitHub Repository 생성
+- 프로젝트 기본 README 작성
+- MIT License 설정
+- .gitignore 설정
+- CHANGELOG.md 생성
+- 프로젝트 개요서 작성 (project-overview.md)
+- 개발 요구사항 정의서 작성 (SRS.md)
+
+#### Day 02 (2026.11.27)
+- MVP 개발 범위 정의서 작성 (MVP-scope.md)
+- 초기 시스템 아키텍처 설계 (architecture.md)
+- 초기 개발 범위 및 완료 기준 정의
+- 시스템 구성 요소별 역할 및 기술 스택 선정
+- 시스템 데이터 처리 흐름 정의
+
 ### Planned
-- 프로젝트 개요 및 개발 목적 정의
-- 개발 요구사항 정의서(SRS) 작성
-- 초기 MVP 개발 범위 확정
-- 시스템 아키텍처 설계
-- 데이터베이스 및 API 설계
+- UI/UX 및 사용자 화면 설계
+- 데이터베이스 모델링 및 ERD 설계
+- API 명세서 작성
+- 상세 시스템 설계
+- 개발 환경 구축
+- MVP 기능 구현 및 테스트
